@@ -1,5 +1,7 @@
 # Case Studies Gallery
 
+The name of each case study is on its card. The dashboards that you can already open are listed in the [Resource Catalog](./platforms).
+
 ::::{grid} 1 1 2 3
 
 :::{card}
@@ -30,5 +32,7 @@
 :::{card}
 :header: Case Study 6
 [![FAIR Climate Risk Data for Businesses](https://raw.githubusercontent.com/FAIR2Adapt/fair-risk-data-for-businesses/refs/heads/main/static/thumbnail.png)](https://fair2adapt.github.io/fair-risk-data-for-businesses/)
+
+Since 2025, this case study works on the climate adaptation strategy of the City of Bremen.
 :::
 ::::

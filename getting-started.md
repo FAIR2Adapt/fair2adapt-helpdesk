@@ -12,7 +12,8 @@ Take some time to explore the Helpdesk’s core features and resources. This ste
 
 - **[Tutorials](./tutorials)**: Access a variety of tutorials designed to guide you through FAIR2Adapt tools and workflows. Tutorials come in multiple formats, including hands-on guides, slides, videos, and case studies.
 - **[Case Studies](./case_studies)**: Learn how FAIR2Adapt principles are applied in real-world scenarios, such as the RiOMar project and other climate adaptation initiatives.
-- **[Platform Resources](./platforms)**: Explore the datasets, tools, and workflows supported by FAIR2Adapt through our comprehensive resource catalog.
+- **[Platform Resources](./platforms)**: Explore the datasets, tools, and workflows supported by FAIR2Adapt through our resource catalog.
+- **[Tutorials](./tutorials)**: Create your first FAIR Digital Object, step by step.
 
 ## Step 3: Participate in FAIR2Adapt Events
 Stay informed about upcoming training sessions, webinars, and hackathons. Engaging in these events will provide opportunities to learn, collaborate, and share insights with others working in climate adaptation.
@@ -27,5 +28,13 @@ FAIR2Adapt is built on collaboration and shared knowledge. Learn how you can:
 Your involvement strengthens our community and ensures the Helpdesk continues to meet the needs of the climate adaptation community.
 
 ## Step 5: Submit a Helpdesk Request
-Need assistance? Use our Helpdesk mailing list to ask questions, report issues, or request guidance. Simply submit your request (f2a-helpdesk-at-simula.no), and our team will respond as quickly as possible.
+The Helpdesk gives technical support to people who want to create FAIR Digital Objects (FDOs). Write to [f2a-helpdesk@lifewatch.eu](mailto:f2a-helpdesk@lifewatch.eu), and the right partner will answer you.
 
+To help us answer quickly, please tell us:
+
+- what you want to do, and with which kind of resource (data, software, workflow or publication);
+- which service you are using, for example ROHub;
+- the link to your Research Object, if you have one;
+- what happened, with the error message or a screenshot.
+
+Please do not send passwords, personal data or restricted data by email.
