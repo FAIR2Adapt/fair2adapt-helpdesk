@@ -9,11 +9,11 @@ project:
   # keywords: []
   authors:
     - name: The FAIR2Adapt Helpdesk
-      email: f2a-helpdesk@simula.no
+      email: f2a-helpdesk@lifewatch.eu
       affiliations:
-        - id: SRL
-          institution: Simula Research Laboratory, Oslo, Norway
-          ror: https://ror.org/00vn06n10
+        - id: LWE
+          institution: LifeWatch ERIC, Seville, Spain
+          ror: https://ror.org/04c04g438
   github: https://github.com/FAIR2Adapt/fair2adapt-helpdesk
   banner: static/FAIR2Adapt_ColourPos_Vertical.png
   toc:
